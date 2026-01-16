@@ -19,7 +19,7 @@ def main():
 
     @st.cache_data(persist=True)
     def load_data():
-        data =pd.read_csv('/home/coder/coursera/Project/mushrooms.csv')
+        data =pd.read_csv('Data/mushrooms.csv')
         label = LabelEncoder()
         for col in data.columns:
             data[col] = label.fit_transform(data[col])
